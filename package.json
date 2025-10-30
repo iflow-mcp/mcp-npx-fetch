@@ -1,5 +1,5 @@
 {
-  "name": "@tokenizin/mcp-npx-fetch",
+  "name": "@iflow-mcp/mcp-npx-fetch",
   "version": "1.0.0",
   "description": "A CLI tool for fetching and processing content using the Model Context Protocol",
   "type": "module",
